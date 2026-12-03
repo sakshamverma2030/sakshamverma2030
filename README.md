@@ -46,7 +46,7 @@ alerts:   Telegram, every entry & exit
 
 - 🏆 &nbsp;Ranked **Top 148** in **GoQuant**
 - ⚡ &nbsp;Built an **ultra-low-latency signal execution system** simulating real-time decisions under market constraints
-- 🛠️ &nbsp;Built **3 specialized systems in C++** — a trade matching engine, an order matching system and a tick database
+- 🛠️ &nbsp;Built **3 specialized systems in C++**
 - 🧠 &nbsp;Solved **600+ LeetCode** problems
 - ⭐ &nbsp;**4-star** rating on **HackerRank**
 
