@@ -31,7 +31,7 @@ data** with strict fills, and only goes live once it survives months it was neve
 
 ```yaml
 role:     Quantitative Developer
-markets:  [SENSEX, NIFTY, XAUUSD, BTC, ETH, PAXG]
+markets:  [SENSEX, NIFTY, GOLD, CRYPTO]
 style:    intraday · rule-based · automated
 engines:  AWS (Linux) · Windows VPS (MT5)
 brokers:  Dhan API · MetaTrader 5
@@ -44,13 +44,11 @@ alerts:   Telegram, every entry & exit
 
 ### Achievements
 
-| | |
-|---|---|
-| 🏆 | Ranked **Top 148** in **GoQuant** |
-| ⚡ | Built an **ultra-low-latency signal execution system** simulating real-time decisions under market constraints |
-| 🛠️ | Built **3 specialized systems in C++** |
-| 🧠 | Solved **600+ LeetCode** problems |
-| ⭐ | **4-star** rating on **HackerRank** |
+- 🏆 &nbsp;Ranked **Top 148** in **GoQuant**
+- ⚡ &nbsp;Built an **ultra-low-latency signal execution system** simulating real-time decisions under market constraints
+- 🛠️ &nbsp;Built **3 specialized systems in C++** — a trade matching engine, an order matching system and a tick database
+- 🧠 &nbsp;Solved **600+ LeetCode** problems
+- ⭐ &nbsp;**4-star** rating on **HackerRank**
 
 <p align="center">
   <img src="assets/strategies.svg" alt="The strategy desk" width="100%"/>
@@ -62,12 +60,16 @@ alerts:   Telegram, every entry & exit
 
 ### Selected work
 
-| | |
+| Project | What it is |
 |---|---|
 | **SENSEX Trading Engine** | Multi-client engine on AWS — live broker data, automated orders and risk management, daily reports, Telegram alerts, auto-deploy from GitHub. |
 | **Backtesting Lab** | Real 1-minute option prices for every strike near the money. Next-minute fills, stops on highs/lows, costs on every fill, out-of-sample testing, results confirmed by a second program and by real broker fills. |
 | **Gold on MT5** | Automated gold system on a Windows VPS with a watchdog — entry and exit alerts on Telegram. |
 | **Crypto Framework** | The same pipeline for crypto futures (BTC, ETH, PAXG) — final-year project, *Algo Trading Framework*. |
+| **[NanoMatch](https://github.com/sakshamverma2030/NanoMatch-A-High-Speed-Trade-Matching-Engine)** | High-speed trade matching engine in C++. |
+| **[Order Matching System](https://github.com/sakshamverma2030/Order-Matching-System)** | Real-time order matching logic and exchange fundamentals, C++. |
+| **[Mini Tick Database](https://github.com/sakshamverma2030/Mini-Tick-Database-Simulator)** | Tick-data storage and query simulator, C++. |
+| **[Binance Futures Bot](https://github.com/sakshamverma2030/binance-futures-trading-bot)** | Automated crypto futures trading bot, Python. |
 | **Research** | Large-scale strategy research and ML experiments, with one hard rule: reject anything that only works on the data it learned from. |
 
 ### Tech stack

@@ -23,7 +23,7 @@
       <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
     </pattern>
     <clipPath id="tape"><rect x="0" y="352" width="1200" height="48"/></clipPath>
-    <clipPath id="name"><rect x="60" y="96" width="760" height="96"/></clipPath>
+    <clipPath id="name"><text x="62" y="176" font-family="Playfair Display, Georgia, 'Times New Roman', serif" font-size="96" font-weight="700" letter-spacing="1">Saksham</text></clipPath>
   </defs>
 
   <rect width="1200" height="400" rx="20" fill="url(#bg)"/>
@@ -45,8 +45,8 @@
   <!-- name with a moving shine -->
   <text x="62" y="176" font-family="Playfair Display, Georgia, 'Times New Roman', serif" font-size="96" font-weight="700" fill="#f5f0e6" letter-spacing="1">Saksham</text>
   <g clip-path="url(#name)">
-    <rect x="-200" y="96" width="140" height="96" fill="url(#shine)" opacity="0.18" transform="skewX(-20)">
-      <animate attributeName="x" values="-200;1000;1000" keyTimes="0;0.5;1" dur="7s" repeatCount="indefinite"/>
+    <rect x="-200" y="80" width="120" height="120" fill="url(#shine)" opacity="0.55" transform="skewX(-20)">
+      <animate attributeName="x" values="-200;700;700" keyTimes="0;0.45;1" dur="7s" repeatCount="indefinite"/>
     </rect>
   </g>
   <rect x="64" y="192" width="96" height="2" fill="url(#gold)"/>
