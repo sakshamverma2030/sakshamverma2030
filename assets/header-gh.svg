@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-label="Saksham — Quantitative Developer. Algorithmic trading for Indian derivatives, gold and crypto.">
   <defs>
     <radialGradient id="glow" cx="0.22" cy="0.38" r="0.7">
-      <stop offset="0" stop-color="#3a2e14" stop-opacity="0.55"/>
+      <stop offset="0" stop-color="#3a2e14" stop-opacity="0.30"/>
       <stop offset="0.45" stop-color="#16120a" stop-opacity="0.35"/>
       <stop offset="1" stop-color="#000" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glow2" cx="0.85" cy="0.55" r="0.5">
-      <stop offset="0" stop-color="#2b2410" stop-opacity="0.45"/>
+      <stop offset="0" stop-color="#2b2410" stop-opacity="0.25"/>
       <stop offset="1" stop-color="#000" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="foil" x1="0" y1="0" x2="1" y2="1">
@@ -42,7 +42,7 @@
   </defs>
 
   <!-- canvas -->
-  <rect width="1200" height="460" rx="22" fill="#070707"/>
+  <rect width="1200" height="460" rx="22" fill="#0d1117"/>
   <rect width="1200" height="460" rx="22" fill="url(#glow)"/>
   <rect width="1200" height="460" rx="22" fill="url(#glow2)"/>
   <rect width="1200" height="460" rx="22" fill="url(#grid)"/>
@@ -55,14 +55,14 @@
   <rect x="344" y="57" width="48" height="1" fill="#d9bd72" opacity="0.5"/>
   <text x="406" y="62" font-family="JetBrains Mono, SF Mono, Consolas, monospace" font-size="11.5" letter-spacing="5" fill="#7d776e">EST. 2023 · PUNE, INDIA</text>
   <g transform="translate(990 48)">
-    <rect width="154" height="26" rx="13" fill="#0f0d09" stroke="#d9bd72" stroke-opacity="0.45"/>
+    <rect width="154" height="26" rx="13" fill="#161b22" stroke="#d9bd72" stroke-opacity="0.45"/>
     <circle cx="16" cy="13" r="4" fill="#d9bd72"><animate attributeName="r" values="4;6;4" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/></circle>
     <text x="30" y="17.5" font-family="JetBrains Mono, SF Mono, Consolas, monospace" font-size="11" letter-spacing="2.5" fill="#e9dcb8">ENGINES LIVE</text>
   </g>
 
   <!-- monogram -->
   <g transform="translate(112 196)">
-    <circle r="60" fill="#0d0b07" stroke="url(#foil)" stroke-width="2"/>
+    <circle r="60" fill="#161b22" stroke="url(#foil)" stroke-width="2"/>
     <circle r="51" fill="none" stroke="#d9bd72" stroke-opacity="0.35" stroke-dasharray="2 5">
       <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="40s" repeatCount="indefinite"/>
     </circle>
@@ -83,7 +83,7 @@
 
   <!-- candlestick panel -->
   <g transform="translate(870 118)">
-    <rect width="290" height="232" rx="14" fill="#0b0a08" fill-opacity="0.75" stroke="#d9bd72" stroke-opacity="0.22"/>
+    <rect width="290" height="232" rx="14" fill="#161b22" fill-opacity="0.75" stroke="#d9bd72" stroke-opacity="0.22"/>
     <text x="16" y="26" font-family="JetBrains Mono, SF Mono, Consolas, monospace" font-size="10.5" letter-spacing="2.5" fill="#d9bd72">SENSEX · 1M</text>
     <text x="274" y="26" text-anchor="end" font-family="JetBrains Mono, SF Mono, Consolas, monospace" font-size="10.5" letter-spacing="1.5" fill="#7d776e">LIVE</text>
     <g stroke="#ffffff" stroke-opacity="0.05"><line x1="14" y1="70" x2="276" y2="70"/><line x1="14" y1="120" x2="276" y2="120"/><line x1="14" y1="170" x2="276" y2="170"/></g>
@@ -91,16 +91,16 @@
       <!-- candles: gold = up, slate = down; appear one by one -->
       <g opacity="0"><animate attributeName="opacity" values="0;1" begin="0.2s" dur="0.3s" fill="freeze"/><line x1="24" y1="176" x2="24" y2="206" stroke="#d9bd72"/><rect x="19" y="182" width="10" height="18" fill="#d9bd72"/></g>
       <g opacity="0"><animate attributeName="opacity" values="0;1" begin="0.4s" dur="0.3s" fill="freeze"/><line x1="40" y1="166" x2="40" y2="196" stroke="#d9bd72"/><rect x="35" y="170" width="10" height="20" fill="#d9bd72"/></g>
-      <g opacity="0"><animate attributeName="opacity" values="0;1" begin="0.6s" dur="0.3s" fill="freeze"/><line x1="56" y1="168" x2="56" y2="196" stroke="#5b5750"/><rect x="51" y="172" width="10" height="16" fill="#5b5750"/></g>
+      <g opacity="0"><animate attributeName="opacity" values="0;1" begin="0.6s" dur="0.3s" fill="freeze"/><line x1="56" y1="168" x2="56" y2="196" stroke="#484f58"/><rect x="51" y="172" width="10" height="16" fill="#484f58"/></g>
       <g opacity="0"><animate attributeName="opacity" values="0;1" begin="0.8s" dur="0.3s" fill="freeze"/><line x1="72" y1="152" x2="72" y2="186" stroke="#d9bd72"/><rect x="67" y="158" width="10" height="22" fill="#d9bd72"/></g>
       <g opacity="0"><animate attributeName="opacity" values="0;1" begin="1.0s" dur="0.3s" fill="freeze"/><line x1="88" y1="142" x2="88" y2="172" stroke="#d9bd72"/><rect x="83" y="146" width="10" height="18" fill="#d9bd72"/></g>
-      <g opacity="0"><animate attributeName="opacity" values="0;1" begin="1.2s" dur="0.3s" fill="freeze"/><line x1="104" y1="144" x2="104" y2="170" stroke="#5b5750"/><rect x="99" y="148" width="10" height="14" fill="#5b5750"/></g>
+      <g opacity="0"><animate attributeName="opacity" values="0;1" begin="1.2s" dur="0.3s" fill="freeze"/><line x1="104" y1="144" x2="104" y2="170" stroke="#484f58"/><rect x="99" y="148" width="10" height="14" fill="#484f58"/></g>
       <g opacity="0"><animate attributeName="opacity" values="0;1" begin="1.4s" dur="0.3s" fill="freeze"/><line x1="120" y1="126" x2="120" y2="160" stroke="#d9bd72"/><rect x="115" y="132" width="10" height="22" fill="#d9bd72"/></g>
       <g opacity="0"><animate attributeName="opacity" values="0;1" begin="1.6s" dur="0.3s" fill="freeze"/><line x1="136" y1="116" x2="136" y2="146" stroke="#d9bd72"/><rect x="131" y="120" width="10" height="18" fill="#d9bd72"/></g>
-      <g opacity="0"><animate attributeName="opacity" values="0;1" begin="1.8s" dur="0.3s" fill="freeze"/><line x1="152" y1="118" x2="152" y2="144" stroke="#5b5750"/><rect x="147" y="122" width="10" height="14" fill="#5b5750"/></g>
+      <g opacity="0"><animate attributeName="opacity" values="0;1" begin="1.8s" dur="0.3s" fill="freeze"/><line x1="152" y1="118" x2="152" y2="144" stroke="#484f58"/><rect x="147" y="122" width="10" height="14" fill="#484f58"/></g>
       <g opacity="0"><animate attributeName="opacity" values="0;1" begin="2.0s" dur="0.3s" fill="freeze"/><line x1="168" y1="100" x2="168" y2="134" stroke="#d9bd72"/><rect x="163" y="106" width="10" height="22" fill="#d9bd72"/></g>
       <g opacity="0"><animate attributeName="opacity" values="0;1" begin="2.2s" dur="0.3s" fill="freeze"/><line x1="184" y1="90" x2="184" y2="120" stroke="#d9bd72"/><rect x="179" y="94" width="10" height="20" fill="#d9bd72"/></g>
-      <g opacity="0"><animate attributeName="opacity" values="0;1" begin="2.4s" dur="0.3s" fill="freeze"/><line x1="200" y1="94" x2="200" y2="118" stroke="#5b5750"/><rect x="195" y="98" width="10" height="12" fill="#5b5750"/></g>
+      <g opacity="0"><animate attributeName="opacity" values="0;1" begin="2.4s" dur="0.3s" fill="freeze"/><line x1="200" y1="94" x2="200" y2="118" stroke="#484f58"/><rect x="195" y="98" width="10" height="12" fill="#484f58"/></g>
       <g opacity="0"><animate attributeName="opacity" values="0;1" begin="2.6s" dur="0.3s" fill="freeze"/><line x1="216" y1="74" x2="216" y2="108" stroke="#d9bd72"/><rect x="211" y="80" width="10" height="22" fill="#d9bd72"/></g>
       <g opacity="0"><animate attributeName="opacity" values="0;1" begin="2.8s" dur="0.3s" fill="freeze"/><line x1="232" y1="62" x2="232" y2="92" stroke="#d9bd72"/><rect x="227" y="66" width="10" height="20" fill="#d9bd72"/></g>
       <g opacity="0"><animate attributeName="opacity" values="0;1" begin="3.0s" dur="0.3s" fill="freeze"/><line x1="248" y1="52" x2="248" y2="82" stroke="#d9bd72"/><rect x="243" y="56" width="10" height="18" fill="#d9bd72"/></g>

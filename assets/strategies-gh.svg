@@ -6,7 +6,7 @@
       <animateTransform attributeName="gradientTransform" type="translate" values="-0.3 0;0.3 0;-0.3 0" dur="8s" repeatCount="indefinite"/>
     </linearGradient>
     <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#14120e"/><stop offset="1" stop-color="#0a0907"/>
+      <stop offset="0" stop-color="#1a2029"/><stop offset="1" stop-color="#0f141b"/>
     </linearGradient>
     <linearGradient id="spark" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#d9bd72" stop-opacity="0.15"/><stop offset="1" stop-color="#f6e7b8"/>
@@ -20,7 +20,7 @@
       .s{fill:none;stroke:url(#spark);stroke-width:1.8;stroke-linejoin:round}
     </style>
   </defs>
-  <rect width="1200" height="480" rx="22" fill="#070707"/>
+  <rect width="1200" height="480" rx="22" fill="#0d1117"/>
   <rect x="0.75" y="0.75" width="1198.5" height="478.5" rx="21.5" fill="none" stroke="url(#foil)" stroke-opacity="0.75"/>
   <text x="40" y="52" class="t">THE STRATEGY DESK</text>
   <text x="1160" y="52" class="t" text-anchor="end" fill="#6f685e">PROPRIETARY · AUTOMATED · RISK-FIRST</text>
@@ -29,7 +29,7 @@
   <!-- row 1 -->
   <g transform="translate(40 92)">
     <rect width="356" height="164" rx="16" fill="url(#card)" stroke="url(#foil)" stroke-opacity="0.45"/>
-    <g transform="translate(306 22)"><circle cx="14" cy="14" r="16" fill="#0d0b07" stroke="#d9bd72" stroke-opacity="0.35"/><path class="i" d="M6 20 L14 8 L22 20 M9 16 H19"/></g>
+    <g transform="translate(306 22)"><circle cx="14" cy="14" r="16" fill="#161b22" stroke="#d9bd72" stroke-opacity="0.35"/><path class="i" d="M6 20 L14 8 L22 20 M9 16 H19"/></g>
     <text x="24" y="38" class="t">01 · SENSEX</text>
     <text x="24" y="84" class="h">Expiry Straddle</text>
     <text x="24" y="112" class="p">Expiry day · options</text>
@@ -37,7 +37,7 @@
   </g>
   <g transform="translate(422 92)">
     <rect width="356" height="164" rx="16" fill="url(#card)" stroke="url(#foil)" stroke-opacity="0.45"/>
-    <g transform="translate(306 22)"><circle cx="14" cy="14" r="16" fill="#0d0b07" stroke="#d9bd72" stroke-opacity="0.35"/><circle class="i" cx="14" cy="14" r="8"/><path class="i" d="M14 9 V14 L18 16"/></g>
+    <g transform="translate(306 22)"><circle cx="14" cy="14" r="16" fill="#161b22" stroke="#d9bd72" stroke-opacity="0.35"/><circle class="i" cx="14" cy="14" r="8"/><path class="i" d="M14 9 V14 L18 16"/></g>
     <text x="24" y="38" class="t">02 · SENSEX</text>
     <text x="24" y="84" class="h">Midday Trend</text>
     <text x="24" y="112" class="p">Intraday · options</text>
@@ -45,7 +45,7 @@
   </g>
   <g transform="translate(804 92)">
     <rect width="356" height="164" rx="16" fill="url(#card)" stroke="url(#foil)" stroke-opacity="0.45"/>
-    <g transform="translate(306 22)"><circle cx="14" cy="14" r="16" fill="#0d0b07" stroke="#d9bd72" stroke-opacity="0.35"/><path class="i" d="M6 10 Q14 22 22 10"/><path class="i" d="M6 18 H22"/></g>
+    <g transform="translate(306 22)"><circle cx="14" cy="14" r="16" fill="#161b22" stroke="#d9bd72" stroke-opacity="0.35"/><path class="i" d="M6 10 Q14 22 22 10"/><path class="i" d="M6 18 H22"/></g>
     <text x="24" y="38" class="t">03 · NIFTY 50</text>
     <text x="24" y="84" class="h">Expiry Strangle</text>
     <text x="24" y="112" class="p">Expiry day · options</text>
@@ -55,7 +55,7 @@
   <!-- row 2 -->
   <g transform="translate(40 280)">
     <rect width="547" height="164" rx="16" fill="url(#card)" stroke="url(#foil)" stroke-opacity="0.45"/>
-    <g transform="translate(497 22)"><circle cx="14" cy="14" r="16" fill="#0d0b07" stroke="#d9bd72" stroke-opacity="0.35"/><path class="i" d="M8 18 L11 10 H17 L20 18 Z M6 18 H22"/></g>
+    <g transform="translate(497 22)"><circle cx="14" cy="14" r="16" fill="#161b22" stroke="#d9bd72" stroke-opacity="0.35"/><path class="i" d="M8 18 L11 10 H17 L20 18 Z M6 18 H22"/></g>
     <text x="24" y="38" class="t">04 · XAUUSD</text>
     <text x="24" y="84" class="h">Gold Trend Ensemble</text>
     <text x="24" y="112" class="p">Daily · MetaTrader 5 · Windows VPS</text>
@@ -64,7 +64,7 @@
   </g>
   <g transform="translate(613 280)">
     <rect width="547" height="164" rx="16" fill="url(#card)" stroke="url(#foil)" stroke-opacity="0.45"/>
-    <g transform="translate(497 22)"><circle cx="14" cy="14" r="16" fill="#0d0b07" stroke="#d9bd72" stroke-opacity="0.35"/><path class="i" d="M14 6 L21 10 V18 L14 22 L7 18 V10 Z M14 6 V22 M7 10 L21 18 M21 10 L7 18"/></g>
+    <g transform="translate(497 22)"><circle cx="14" cy="14" r="16" fill="#161b22" stroke="#d9bd72" stroke-opacity="0.35"/><path class="i" d="M14 6 L21 10 V18 L14 22 L7 18 V10 Z M14 6 V22 M7 10 L21 18 M21 10 L7 18"/></g>
     <text x="24" y="38" class="t">05 · CRYPTO</text>
     <text x="24" y="84" class="h">Crypto Framework</text>
     <text x="24" y="112" class="p">Perpetual futures · BTC · ETH · PAXG</text>

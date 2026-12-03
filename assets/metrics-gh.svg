@@ -10,7 +10,7 @@
       .l{font-family:JetBrains Mono,SF Mono,Consolas,monospace;font-size:11px;letter-spacing:3.5px;fill:#9a9286}
     </style>
   </defs>
-  <rect width="1200" height="150" rx="20" fill="#070707"/>
+  <rect width="1200" height="150" rx="20" fill="#0d1117"/>
   <rect x="0.75" y="0.75" width="1198.5" height="148.5" rx="19.5" fill="none" stroke="url(#foil)" stroke-opacity="0.7"/>
   <g stroke="#d9bd72" stroke-opacity="0.18"><line x1="300" y1="34" x2="300" y2="116"/><line x1="600" y1="34" x2="600" y2="116"/><line x1="900" y1="34" x2="900" y2="116"/></g>
   <g text-anchor="middle">
