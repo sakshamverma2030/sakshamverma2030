@@ -3,10 +3,14 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sakshamverma2030/"><img src="https://img.shields.io/badge/LinkedIn-0b0b0c?style=for-the-badge&logo=linkedin&logoColor=d9bd72" alt="LinkedIn"/></a>
-  <a href="https://x.com/SakshamV2030"><img src="https://img.shields.io/badge/X-0b0b0c?style=for-the-badge&logo=x&logoColor=d9bd72" alt="X"/></a>
-  <a href="https://www.instagram.com/sakshamverma2030/"><img src="https://img.shields.io/badge/Instagram-0b0b0c?style=for-the-badge&logo=instagram&logoColor=d9bd72" alt="Instagram"/></a>
-  <a href="mailto:512sakshamverma@gmail.com"><img src="https://img.shields.io/badge/Email-0b0b0c?style=for-the-badge&logo=gmail&logoColor=d9bd72" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/sakshamverma2030/"><img src="https://img.shields.io/badge/LinkedIn-070707?style=for-the-badge&logo=linkedin&logoColor=d9bd72" alt="LinkedIn"/></a>
+  <a href="https://x.com/SakshamV2030"><img src="https://img.shields.io/badge/X-070707?style=for-the-badge&logo=x&logoColor=d9bd72" alt="X"/></a>
+  <a href="https://www.instagram.com/sakshamverma2030/"><img src="https://img.shields.io/badge/Instagram-070707?style=for-the-badge&logo=instagram&logoColor=d9bd72" alt="Instagram"/></a>
+  <a href="mailto:512sakshamverma@gmail.com"><img src="https://img.shields.io/badge/Email-070707?style=for-the-badge&logo=gmail&logoColor=d9bd72" alt="Email"/></a>
+</p>
+
+<p align="center">
+  <img src="assets/metrics.svg" alt="6 markets · 2 engines live · 1-minute data · 24/7 automated" width="100%"/>
 </p>
 
 <br/>
@@ -75,31 +79,39 @@ alerts:   Telegram, every entry & exit
 ### Tech stack
 
 <p>
-  <img src="https://img.shields.io/badge/C++-0b0b0c?style=flat-square&logo=cplusplus&logoColor=d9bd72" alt="C++"/>
-  <img src="https://img.shields.io/badge/Python-0b0b0c?style=flat-square&logo=python&logoColor=d9bd72" alt="Python"/>
-  <img src="https://img.shields.io/badge/Rust-0b0b0c?style=flat-square&logo=rust&logoColor=d9bd72" alt="Rust"/>
-  <img src="https://img.shields.io/badge/C%23-0b0b0c?style=flat-square&logo=dotnet&logoColor=d9bd72" alt="C#"/>
-  <img src="https://img.shields.io/badge/pandas-0b0b0c?style=flat-square&logo=pandas&logoColor=d9bd72" alt="pandas"/>
-  <img src="https://img.shields.io/badge/NumPy-0b0b0c?style=flat-square&logo=numpy&logoColor=d9bd72" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/scikit--learn-0b0b0c?style=flat-square&logo=scikitlearn&logoColor=d9bd72" alt="scikit-learn"/>
-  <img src="https://img.shields.io/badge/Matplotlib-0b0b0c?style=flat-square&logo=plotly&logoColor=d9bd72" alt="Matplotlib"/>
-  <img src="https://img.shields.io/badge/FastAPI-0b0b0c?style=flat-square&logo=fastapi&logoColor=d9bd72" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/AWS%20EC2-0b0b0c?style=flat-square&logo=amazonaws&logoColor=d9bd72" alt="AWS"/>
-  <img src="https://img.shields.io/badge/MetaTrader%205-0b0b0c?style=flat-square&logo=metatrader&logoColor=d9bd72" alt="MetaTrader 5"/>
-  <img src="https://img.shields.io/badge/TradingView%20·%20Pine-0b0b0c?style=flat-square&logo=tradingview&logoColor=d9bd72" alt="TradingView"/>
-  <img src="https://img.shields.io/badge/Telegram%20Bots-0b0b0c?style=flat-square&logo=telegram&logoColor=d9bd72" alt="Telegram"/>
-  <img src="https://img.shields.io/badge/HTML5-0b0b0c?style=flat-square&logo=html5&logoColor=d9bd72" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/Git-0b0b0c?style=flat-square&logo=git&logoColor=d9bd72" alt="Git"/>
+  <img src="https://img.shields.io/badge/C++-070707?style=flat-square&logo=cplusplus&logoColor=d9bd72" alt="C++"/>
+  <img src="https://img.shields.io/badge/Python-070707?style=flat-square&logo=python&logoColor=d9bd72" alt="Python"/>
+  <img src="https://img.shields.io/badge/Rust-070707?style=flat-square&logo=rust&logoColor=d9bd72" alt="Rust"/>
+  <img src="https://img.shields.io/badge/C%23-070707?style=flat-square&logo=dotnet&logoColor=d9bd72" alt="C#"/>
+  <img src="https://img.shields.io/badge/pandas-070707?style=flat-square&logo=pandas&logoColor=d9bd72" alt="pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-070707?style=flat-square&logo=numpy&logoColor=d9bd72" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/scikit--learn-070707?style=flat-square&logo=scikitlearn&logoColor=d9bd72" alt="scikit-learn"/>
+  <img src="https://img.shields.io/badge/Matplotlib-070707?style=flat-square&logo=plotly&logoColor=d9bd72" alt="Matplotlib"/>
+  <img src="https://img.shields.io/badge/FastAPI-070707?style=flat-square&logo=fastapi&logoColor=d9bd72" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/AWS%20EC2-070707?style=flat-square&logo=amazonaws&logoColor=d9bd72" alt="AWS"/>
+  <img src="https://img.shields.io/badge/MetaTrader%205-070707?style=flat-square&logo=metatrader&logoColor=d9bd72" alt="MetaTrader 5"/>
+  <img src="https://img.shields.io/badge/TradingView%20·%20Pine-070707?style=flat-square&logo=tradingview&logoColor=d9bd72" alt="TradingView"/>
+  <img src="https://img.shields.io/badge/Telegram%20Bots-070707?style=flat-square&logo=telegram&logoColor=d9bd72" alt="Telegram"/>
+  <img src="https://img.shields.io/badge/HTML5-070707?style=flat-square&logo=html5&logoColor=d9bd72" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/Git-070707?style=flat-square&logo=git&logoColor=d9bd72" alt="Git"/>
 </p>
 
 ### GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=sakshamverma2030&show_icons=true&hide_border=true&bg_color=0b0b0c&title_color=d9bd72&icon_color=d9bd72&text_color=a8a29e&ring_color=d9bd72" height="165" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=sakshamverma2030&layout=compact&hide_border=true&bg_color=0b0b0c&title_color=d9bd72&text_color=a8a29e" height="165" alt="Top languages"/>
+  <img src="https://github-readme-stats.shion.dev/api?username=sakshamverma2030&show_icons=true&hide_border=true&bg_color=070707&title_color=d9bd72&icon_color=d9bd72&text_color=a8a29e&ring_color=d9bd72" height="165" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=sakshamverma2030&layout=compact&hide_border=true&bg_color=070707&title_color=d9bd72&text_color=a8a29e" height="165" alt="Top languages"/>
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=sakshamverma2030&hide_border=true&background=0b0b0c&ring=d9bd72&fire=d9bd72&currStreakLabel=d9bd72&sideLabels=a8a29e&currStreakNum=f5f0e6&sideNums=f5f0e6&dates=8a8580&stroke=2a2826" alt="GitHub streak"/>
+  <img src="https://streak-stats.demolab.com/?user=sakshamverma2030&hide_border=true&background=070707&ring=d9bd72&fire=d9bd72&currStreakLabel=d9bd72&sideLabels=a8a29e&currStreakNum=f5f0e6&sideNums=f5f0e6&dates=8a8580&stroke=2a2826" alt="GitHub streak"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sakshamverma2030/sakshamverma2030/output/snake-gold.svg" alt="contribution snake" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="assets/footer.svg" alt="Discipline · Data · Execution" width="80%"/>
 </p>
 
 <p align="center"><sub>Trading involves risk. Everything here is engineering and research, not investment advice.</sub></p>

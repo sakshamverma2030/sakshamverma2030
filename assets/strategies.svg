@@ -1,65 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="Strategy desk">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-label="The strategy desk">
   <defs>
-    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#8c6d2e"/><stop offset="0.45" stop-color="#e8d29a"/><stop offset="1" stop-color="#b8923f"/>
+    <linearGradient id="foil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7a5a22"/><stop offset="0.25" stop-color="#e9d49b"/><stop offset="0.45" stop-color="#b48a3c"/>
+      <stop offset="0.65" stop-color="#f6e7b8"/><stop offset="1" stop-color="#a77d33"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.3 0;0.3 0;-0.3 0" dur="8s" repeatCount="indefinite"/>
     </linearGradient>
     <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#151517"/><stop offset="1" stop-color="#0d0d0f"/>
+      <stop offset="0" stop-color="#14120e"/><stop offset="1" stop-color="#0a0907"/>
+    </linearGradient>
+    <linearGradient id="spark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d9bd72" stop-opacity="0.15"/><stop offset="1" stop-color="#f6e7b8"/>
     </linearGradient>
     <style>
-      .t{font-family:JetBrains Mono,SF Mono,Consolas,monospace;font-size:11px;letter-spacing:3px;fill:#d9bd72}
-      .h{font-family:Playfair Display,Georgia,'Times New Roman',serif;font-size:25px;font-weight:700;fill:#f5f0e6}
-      .p{font-family:Inter,Segoe UI,Helvetica,Arial,sans-serif;font-size:14px;fill:#a8a29e}
-      .k{font-family:JetBrains Mono,SF Mono,Consolas,monospace;font-size:11.5px;letter-spacing:1px;fill:#d6d3d1}
-      .s{fill:none;stroke:url(#gold);stroke-width:1.8;stroke-linejoin:round}
+      .t{font-family:JetBrains Mono,SF Mono,Consolas,monospace;font-size:10.5px;letter-spacing:3.5px;fill:#d9bd72}
+      .h{font-family:Playfair Display,Didot,Georgia,'Times New Roman',serif;font-size:27px;font-weight:700;fill:#f3ead6}
+      .p{font-family:Inter,Segoe UI,Helvetica,Arial,sans-serif;font-size:13.5px;fill:#8f877b;letter-spacing:0.3px}
+      .k{font-family:JetBrains Mono,SF Mono,Consolas,monospace;font-size:10.5px;letter-spacing:2px;fill:#6f685e}
+      .i{fill:none;stroke:#d9bd72;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+      .s{fill:none;stroke:url(#spark);stroke-width:1.8;stroke-linejoin:round}
     </style>
   </defs>
-  <rect width="1200" height="470" rx="20" fill="#0b0b0c"/>
-  <rect x="0.5" y="0.5" width="1199" height="469" rx="20" fill="none" stroke="url(#gold)" stroke-opacity="0.4"/>
+  <rect width="1200" height="480" rx="22" fill="#070707"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="478.5" rx="21.5" fill="none" stroke="url(#foil)" stroke-opacity="0.75"/>
   <text x="40" y="52" class="t">THE STRATEGY DESK</text>
-  <text x="1160" y="52" class="t" text-anchor="end" fill="#8a8580">INTRADAY · RULE-BASED · AUTOMATED</text>
-  <rect x="40" y="66" width="1120" height="1" fill="url(#gold)" opacity="0.35"/>
+  <text x="1160" y="52" class="t" text-anchor="end" fill="#6f685e">PROPRIETARY · AUTOMATED · RISK-FIRST</text>
+  <rect x="40" y="68" width="1120" height="1" fill="url(#foil)" opacity="0.35"/>
 
-  <!-- card 1 -->
-  <g transform="translate(40 90)">
-    <rect width="356" height="160" rx="14" fill="url(#card)" stroke="#2a2826"/>
-    <text x="22" y="34" class="t">01 · SENSEX · EXPIRY DAY</text>
-    <text x="22" y="70" class="h">Expiry Straddle</text>
-    <text x="22" y="104" class="p">Proprietary rules · fully automated</text>
-    <path class="s" d="M250 150 L270 140 L290 146 L310 128 L334 132"/>
+  <!-- row 1 -->
+  <g transform="translate(40 92)">
+    <rect width="356" height="164" rx="16" fill="url(#card)" stroke="url(#foil)" stroke-opacity="0.45"/>
+    <g transform="translate(306 22)"><circle cx="14" cy="14" r="16" fill="#0d0b07" stroke="#d9bd72" stroke-opacity="0.35"/><path class="i" d="M6 20 L14 8 L22 20 M9 16 H19"/></g>
+    <text x="24" y="38" class="t">01 · SENSEX</text>
+    <text x="24" y="84" class="h">Expiry Straddle</text>
+    <text x="24" y="112" class="p">Expiry day · options</text>
+    <path class="s" d="M24 144 L60 138 L96 141 L132 128 L168 132 L204 120 L240 124 L276 112 L332 104"/>
   </g>
-  <!-- card 2 -->
-  <g transform="translate(422 90)">
-    <rect width="356" height="160" rx="14" fill="url(#card)" stroke="#2a2826"/>
-    <text x="22" y="34" class="t">02 · SENSEX · MIDDAY</text>
-    <text x="22" y="70" class="h">Midday Trend</text>
-    <text x="22" y="104" class="p">Proprietary rules · fully automated</text>
-    <path class="s" d="M250 150 L272 146 L292 132 L312 126 L334 110"/>
+  <g transform="translate(422 92)">
+    <rect width="356" height="164" rx="16" fill="url(#card)" stroke="url(#foil)" stroke-opacity="0.45"/>
+    <g transform="translate(306 22)"><circle cx="14" cy="14" r="16" fill="#0d0b07" stroke="#d9bd72" stroke-opacity="0.35"/><circle class="i" cx="14" cy="14" r="8"/><path class="i" d="M14 9 V14 L18 16"/></g>
+    <text x="24" y="38" class="t">02 · SENSEX</text>
+    <text x="24" y="84" class="h">Midday Trend</text>
+    <text x="24" y="112" class="p">Intraday · options</text>
+    <path class="s" d="M24 146 L60 144 L96 136 L132 138 L168 124 L204 118 L240 110 L276 104 L332 92"/>
   </g>
-  <!-- card 3 -->
-  <g transform="translate(804 90)">
-    <rect width="356" height="160" rx="14" fill="url(#card)" stroke="#2a2826"/>
-    <text x="22" y="34" class="t">03 · NIFTY · EXPIRY DAY</text>
-    <text x="22" y="70" class="h">Expiry Strangle</text>
-    <text x="22" y="104" class="p">Proprietary rules · fully automated</text>
-    <path class="s" d="M250 112 L272 126 L292 134 L312 142 L334 146"/>
+  <g transform="translate(804 92)">
+    <rect width="356" height="164" rx="16" fill="url(#card)" stroke="url(#foil)" stroke-opacity="0.45"/>
+    <g transform="translate(306 22)"><circle cx="14" cy="14" r="16" fill="#0d0b07" stroke="#d9bd72" stroke-opacity="0.35"/><path class="i" d="M6 10 Q14 22 22 10"/><path class="i" d="M6 18 H22"/></g>
+    <text x="24" y="38" class="t">03 · NIFTY 50</text>
+    <text x="24" y="84" class="h">Expiry Strangle</text>
+    <text x="24" y="112" class="p">Expiry day · options</text>
+    <path class="s" d="M24 116 L60 124 L96 120 L132 132 L168 128 L204 138 L240 134 L276 142 L332 144"/>
   </g>
-  <!-- card 4 -->
-  <g transform="translate(40 274)">
-    <rect width="547" height="160" rx="14" fill="url(#card)" stroke="#2a2826"/>
-    <text x="22" y="34" class="t">04 · XAUUSD · DAILY</text>
-    <text x="22" y="70" class="h">Gold Trend Ensemble</text>
-    <text x="22" y="104" class="p">Proprietary rules · runs on MetaTrader 5</text>
-    <text x="22" y="144" class="k">MT5 · WINDOWS VPS · WATCHDOG · TELEGRAM ALERTS</text>
-    <path class="s" d="M420 70 L440 64 L460 72 L480 54 L500 58 L522 40"/>
+
+  <!-- row 2 -->
+  <g transform="translate(40 280)">
+    <rect width="547" height="164" rx="16" fill="url(#card)" stroke="url(#foil)" stroke-opacity="0.45"/>
+    <g transform="translate(497 22)"><circle cx="14" cy="14" r="16" fill="#0d0b07" stroke="#d9bd72" stroke-opacity="0.35"/><path class="i" d="M8 18 L11 10 H17 L20 18 Z M6 18 H22"/></g>
+    <text x="24" y="38" class="t">04 · XAUUSD</text>
+    <text x="24" y="84" class="h">Gold Trend Ensemble</text>
+    <text x="24" y="112" class="p">Daily · MetaTrader 5 · Windows VPS</text>
+    <text x="24" y="142" class="k">WATCHDOG · TELEGRAM ALERTS · 24/5</text>
+    <path class="s" d="M330 140 L360 134 L390 138 L420 122 L450 126 L480 110 L520 98"/>
   </g>
-  <!-- card 5 -->
-  <g transform="translate(613 274)">
-    <rect width="547" height="160" rx="14" fill="url(#card)" stroke="#2a2826"/>
-    <text x="22" y="34" class="t">05 · CRYPTO · FUTURES</text>
-    <text x="22" y="70" class="h">Crypto Framework</text>
-    <text x="22" y="104" class="p">BTC · ETH · PAXG</text>
-    <text x="22" y="144" class="k">FINAL-YEAR PROJECT · ALGO TRADING FRAMEWORK</text>
-    <path class="s" d="M420 66 L440 50 L460 60 L480 44 L500 54 L522 36"/>
+  <g transform="translate(613 280)">
+    <rect width="547" height="164" rx="16" fill="url(#card)" stroke="url(#foil)" stroke-opacity="0.45"/>
+    <g transform="translate(497 22)"><circle cx="14" cy="14" r="16" fill="#0d0b07" stroke="#d9bd72" stroke-opacity="0.35"/><path class="i" d="M14 6 L21 10 V18 L14 22 L7 18 V10 Z M14 6 V22 M7 10 L21 18 M21 10 L7 18"/></g>
+    <text x="24" y="38" class="t">05 · CRYPTO</text>
+    <text x="24" y="84" class="h">Crypto Framework</text>
+    <text x="24" y="112" class="p">Perpetual futures · BTC · ETH · PAXG</text>
+    <text x="24" y="142" class="k">FINAL-YEAR PROJECT · ALGO TRADING FRAMEWORK</text>
+    <path class="s" d="M330 136 L360 120 L390 128 L420 112 L450 120 L480 102 L520 92"/>
   </g>
 </svg>

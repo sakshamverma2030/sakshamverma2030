@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="6 markets, 2 live engines, 1-minute data, 24/7 automation">
+  <defs>
+    <linearGradient id="foil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7a5a22"/><stop offset="0.25" stop-color="#e9d49b"/><stop offset="0.45" stop-color="#b48a3c"/>
+      <stop offset="0.65" stop-color="#f6e7b8"/><stop offset="1" stop-color="#a77d33"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.3 0;0.3 0;-0.3 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <style>
+      .n{font-family:Playfair Display,Didot,Georgia,'Times New Roman',serif;font-size:46px;font-weight:700;fill:url(#foil)}
+      .l{font-family:JetBrains Mono,SF Mono,Consolas,monospace;font-size:11px;letter-spacing:3.5px;fill:#9a9286}
+    </style>
+  </defs>
+  <rect width="1200" height="150" rx="20" fill="#070707"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="148.5" rx="19.5" fill="none" stroke="url(#foil)" stroke-opacity="0.7"/>
+  <g stroke="#d9bd72" stroke-opacity="0.18"><line x1="300" y1="34" x2="300" y2="116"/><line x1="600" y1="34" x2="600" y2="116"/><line x1="900" y1="34" x2="900" y2="116"/></g>
+  <g text-anchor="middle">
+    <text x="150" y="84" class="n">06</text><text x="150" y="112" class="l">MARKETS TRADED</text>
+    <text x="450" y="84" class="n">02</text><text x="450" y="112" class="l">ENGINES LIVE</text>
+    <text x="750" y="84" class="n">1-MIN</text><text x="750" y="112" class="l">REAL MARKET DATA</text>
+    <text x="1050" y="84" class="n">24/7</text><text x="1050" y="112" class="l">AUTOMATED</text>
+  </g>
+</svg>
