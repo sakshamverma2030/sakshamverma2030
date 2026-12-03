@@ -66,7 +66,7 @@
     <circle r="51" fill="none" stroke="#d9bd72" stroke-opacity="0.35" stroke-dasharray="2 5">
       <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="40s" repeatCount="indefinite"/>
     </circle>
-    <text y="24" text-anchor="middle" font-family="Playfair Display, Didot, Georgia, 'Times New Roman', serif" font-size="70" font-weight="700" fill="url(#foil)">S</text>
+    <text y="25" text-anchor="middle" font-family="Playfair Display, Didot, Georgia, 'Times New Roman', serif" font-size="72" font-weight="700" fill="url(#foil)">$</text>
   </g>
 
   <!-- name -->
