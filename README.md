@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Saksham — Quantitative Developer · Algorithmic trading for Indian derivatives, gold & crypto" width="100%"/>
+  <img src="assets/header-gold.svg" alt="Saksham — Quantitative Developer · Algorithmic trading for Indian derivatives, gold & crypto" width="100%"/>
 </p>
 
 <p align="center">
