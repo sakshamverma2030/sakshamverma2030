@@ -1,24 +1,103 @@
-# Saksham 
+<p align="center">
+  <img src="assets/header.svg" alt="Saksham — Quantitative Developer · Algorithmic trading for Indian derivatives, gold & crypto" width="100%"/>
+</p>
 
-Final  Year B.Tech (Electrical and Computer Engineering) student at BVCOE, Pune  
+<p align="center">
+  <a href="https://www.linkedin.com/in/sakshamverma2030/"><img src="https://img.shields.io/badge/LinkedIn-0b0b0c?style=for-the-badge&logo=linkedin&logoColor=d9bd72" alt="LinkedIn"/></a>
+  <a href="https://x.com/SakshamV2030"><img src="https://img.shields.io/badge/X-0b0b0c?style=for-the-badge&logo=x&logoColor=d9bd72" alt="X"/></a>
+  <a href="https://www.instagram.com/sakshamverma2030/"><img src="https://img.shields.io/badge/Instagram-0b0b0c?style=for-the-badge&logo=instagram&logoColor=d9bd72" alt="Instagram"/></a>
+  <a href="mailto:512sakshamverma@gmail.com"><img src="https://img.shields.io/badge/Email-0b0b0c?style=for-the-badge&logo=gmail&logoColor=d9bd72" alt="Email"/></a>
+</p>
 
-## Achievements
-- Ranked Top 148 in GoQuant.
-- Built an ultra-low latency signal execution system simulating real-time decision-making under market constraints.
-- Built 3 specialized systems in C++.
-- Solved 600+ LeetCode problems, demonstrating strong algorithmic and problem-solving skills.
-- Achieved 4-star rating on HackerRank across various programming challenges.
+<br/>
 
+<table>
+<tr>
+<td width="58%" valign="top">
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/sakshamverma2030/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/sakshamverma2030/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/SakshamV2030) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:512sakshamverma@gmail.com) 
+### About
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=sakshamverma2030&theme=dracula&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=sakshamverma2030&theme=dracula&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=sakshamverma2030&theme=dracula&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+Final-year **B.Tech (Electrical & Computer Engineering)** student at **BVCOE, Pune**.
 
+I design, test and run **algorithmic trading systems** — from the first idea on a chart to an engine
+that places its own orders in the cloud. My focus is **Indian index derivatives** (SENSEX & NIFTY on
+BSE/NSE), **gold** (XAUUSD) and **crypto** futures. Every strategy is judged on **real 1-minute market
+data** with strict fills, and only goes live once it survives months it was never fitted on.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</td>
+<td width="42%" valign="top">
+
+### At a glance
+
+```yaml
+role:     Quantitative Developer
+markets:  [SENSEX, NIFTY, XAUUSD, BTC, ETH, PAXG]
+style:    intraday · rule-based · automated
+engines:  AWS (Linux) · Windows VPS (MT5)
+brokers:  Dhan API · MetaTrader 5
+alerts:   Telegram, every entry & exit
+```
+
+</td>
+</tr>
+</table>
+
+### Achievements
+
+| | |
+|---|---|
+| 🏆 | Ranked **Top 148** in **GoQuant** |
+| ⚡ | Built an **ultra-low-latency signal execution system** simulating real-time decisions under market constraints |
+| 🛠️ | Built **3 specialized systems in C++** |
+| 🧠 | Solved **600+ LeetCode** problems |
+| ⭐ | **4-star** rating on **HackerRank** |
+
+<p align="center">
+  <img src="assets/strategies.svg" alt="The strategy desk" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="assets/pipeline.svg" alt="From data to live orders" width="100%"/>
+</p>
+
+### Selected work
+
+| | |
+|---|---|
+| **SENSEX Trading Engine** | Multi-client engine on AWS — live broker data, automated orders and risk management, daily reports, Telegram alerts, auto-deploy from GitHub. |
+| **Backtesting Lab** | Real 1-minute option prices for every strike near the money. Next-minute fills, stops on highs/lows, costs on every fill, out-of-sample testing, results confirmed by a second program and by real broker fills. |
+| **Gold on MT5** | Automated gold system on a Windows VPS with a watchdog — entry and exit alerts on Telegram. |
+| **Crypto Framework** | The same pipeline for crypto futures (BTC, ETH, PAXG) — final-year project, *Algo Trading Framework*. |
+| **Research** | Large-scale strategy research and ML experiments, with one hard rule: reject anything that only works on the data it learned from. |
+
+### Tech stack
+
+<p>
+  <img src="https://img.shields.io/badge/C++-0b0b0c?style=flat-square&logo=cplusplus&logoColor=d9bd72" alt="C++"/>
+  <img src="https://img.shields.io/badge/Python-0b0b0c?style=flat-square&logo=python&logoColor=d9bd72" alt="Python"/>
+  <img src="https://img.shields.io/badge/Rust-0b0b0c?style=flat-square&logo=rust&logoColor=d9bd72" alt="Rust"/>
+  <img src="https://img.shields.io/badge/C%23-0b0b0c?style=flat-square&logo=dotnet&logoColor=d9bd72" alt="C#"/>
+  <img src="https://img.shields.io/badge/pandas-0b0b0c?style=flat-square&logo=pandas&logoColor=d9bd72" alt="pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-0b0b0c?style=flat-square&logo=numpy&logoColor=d9bd72" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/scikit--learn-0b0b0c?style=flat-square&logo=scikitlearn&logoColor=d9bd72" alt="scikit-learn"/>
+  <img src="https://img.shields.io/badge/Matplotlib-0b0b0c?style=flat-square&logo=plotly&logoColor=d9bd72" alt="Matplotlib"/>
+  <img src="https://img.shields.io/badge/FastAPI-0b0b0c?style=flat-square&logo=fastapi&logoColor=d9bd72" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/AWS%20EC2-0b0b0c?style=flat-square&logo=amazonaws&logoColor=d9bd72" alt="AWS"/>
+  <img src="https://img.shields.io/badge/MetaTrader%205-0b0b0c?style=flat-square&logo=metatrader&logoColor=d9bd72" alt="MetaTrader 5"/>
+  <img src="https://img.shields.io/badge/TradingView%20·%20Pine-0b0b0c?style=flat-square&logo=tradingview&logoColor=d9bd72" alt="TradingView"/>
+  <img src="https://img.shields.io/badge/Telegram%20Bots-0b0b0c?style=flat-square&logo=telegram&logoColor=d9bd72" alt="Telegram"/>
+  <img src="https://img.shields.io/badge/HTML5-0b0b0c?style=flat-square&logo=html5&logoColor=d9bd72" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/Git-0b0b0c?style=flat-square&logo=git&logoColor=d9bd72" alt="Git"/>
+</p>
+
+### GitHub
+
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=sakshamverma2030&show_icons=true&hide_border=true&bg_color=0b0b0c&title_color=d9bd72&icon_color=d9bd72&text_color=a8a29e&ring_color=d9bd72" height="165" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=sakshamverma2030&layout=compact&hide_border=true&bg_color=0b0b0c&title_color=d9bd72&text_color=a8a29e" height="165" alt="Top languages"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=sakshamverma2030&hide_border=true&background=0b0b0c&ring=d9bd72&fire=d9bd72&currStreakLabel=d9bd72&sideLabels=a8a29e&currStreakNum=f5f0e6&sideNums=f5f0e6&dates=8a8580&stroke=2a2826" alt="GitHub streak"/>
+</p>
+
+<p align="center"><sub>Trading involves risk. Everything here is engineering and research, not investment advice.</sub></p>

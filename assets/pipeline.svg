@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="Research to execution pipeline">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8c6d2e"/><stop offset="0.45" stop-color="#e8d29a"/><stop offset="1" stop-color="#b8923f"/>
+    </linearGradient>
+    <style>
+      .t{font-family:JetBrains Mono,SF Mono,Consolas,monospace;font-size:11px;letter-spacing:3px;fill:#d9bd72}
+      .n{font-family:JetBrains Mono,SF Mono,Consolas,monospace;font-size:12px;letter-spacing:2px;fill:#8a8580}
+      .h{font-family:Playfair Display,Georgia,'Times New Roman',serif;font-size:19px;font-weight:700;fill:#f5f0e6}
+      .p{font-family:Inter,Segoe UI,Helvetica,Arial,sans-serif;font-size:12.5px;fill:#a8a29e}
+    </style>
+  </defs>
+  <rect width="1200" height="220" rx="20" fill="#0b0b0c"/>
+  <rect x="0.5" y="0.5" width="1199" height="219" rx="20" fill="none" stroke="url(#gold)" stroke-opacity="0.4"/>
+  <text x="40" y="46" class="t">FROM DATA TO LIVE ORDERS</text>
+  <line x1="110" y1="104" x2="1090" y2="104" stroke="#3a3530" stroke-width="1.2"/>
+  <line x1="110" y1="104" x2="1090" y2="104" stroke="url(#gold)" stroke-width="2" stroke-dasharray="40 980">
+    <animate attributeName="stroke-dashoffset" values="0;-1020" dur="5s" repeatCount="indefinite"/>
+  </line>
+  <g>
+    <g transform="translate(110 104)"><circle r="9" fill="#0b0b0c" stroke="url(#gold)" stroke-width="2"/><text y="-22" class="n" text-anchor="middle">01</text></g>
+    <g transform="translate(306 104)"><circle r="9" fill="#0b0b0c" stroke="url(#gold)" stroke-width="2"/><text y="-22" class="n" text-anchor="middle">02</text></g>
+    <g transform="translate(502 104)"><circle r="9" fill="#0b0b0c" stroke="url(#gold)" stroke-width="2"/><text y="-22" class="n" text-anchor="middle">03</text></g>
+    <g transform="translate(698 104)"><circle r="9" fill="#0b0b0c" stroke="url(#gold)" stroke-width="2"/><text y="-22" class="n" text-anchor="middle">04</text></g>
+    <g transform="translate(894 104)"><circle r="9" fill="#0b0b0c" stroke="url(#gold)" stroke-width="2"/><text y="-22" class="n" text-anchor="middle">05</text></g>
+    <g transform="translate(1090 104)"><circle r="9" fill="#d9bd72"/><text y="-22" class="n" text-anchor="middle">06</text></g>
+  </g>
+  <g text-anchor="middle">
+    <text x="110" y="146" class="h">Real Data</text><text x="110" y="168" class="p">1-minute option prices</text><text x="110" y="186" class="p">every strike, every minute</text>
+    <text x="306" y="146" class="h">Signal</text><text x="306" y="168" class="p">decided only on bars</text><text x="306" y="186" class="p">that have already closed</text>
+    <text x="502" y="146" class="h">Strict Fills</text><text x="502" y="168" class="p">next-minute entry, stops on</text><text x="502" y="186" class="p">highs/lows, costs on every fill</text>
+    <text x="698" y="146" class="h">Out-of-Sample</text><text x="698" y="168" class="p">choose on the past,</text><text x="698" y="186" class="p">judge on unseen months</text>
+    <text x="894" y="146" class="h">Verify</text><text x="894" y="168" class="p">second program + replay</text><text x="894" y="186" class="p">against real broker fills</text>
+    <text x="1090" y="146" class="h">Execute</text><text x="1090" y="168" class="p">cloud engine, broker API,</text><text x="1090" y="186" class="p">alerts on every trade</text>
+  </g>
+</svg>

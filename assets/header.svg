@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Saksham — Quantitative Developer, Algorithmic Trading">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0b0c"/>
+      <stop offset="0.6" stop-color="#121214"/>
+      <stop offset="1" stop-color="#08080a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8c6d2e"/>
+      <stop offset="0.45" stop-color="#e8d29a"/>
+      <stop offset="1" stop-color="#b8923f"/>
+    </linearGradient>
+    <linearGradient id="goldv" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9bd72" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#d9bd72" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <clipPath id="tape"><rect x="0" y="352" width="1200" height="48"/></clipPath>
+    <clipPath id="name"><rect x="60" y="96" width="760" height="96"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="400" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="400" rx="20" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="1199" height="399" rx="20" fill="none" stroke="url(#gold)" stroke-opacity="0.55"/>
+
+  <!-- corner marks -->
+  <g stroke="#d9bd72" stroke-opacity="0.7" stroke-width="1.2" fill="none">
+    <path d="M28 52V28H52"/><path d="M1148 28H1172V52"/>
+  </g>
+
+  <!-- top line -->
+  <text x="64" y="74" font-family="JetBrains Mono, SF Mono, Consolas, monospace" font-size="12" letter-spacing="4" fill="#d9bd72">QUANTITATIVE DEVELOPER</text>
+  <g transform="translate(940 58)">
+    <circle cx="6" cy="10" r="4" fill="#d9bd72"><animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite"/></circle>
+    <text x="18" y="14" font-family="JetBrains Mono, SF Mono, Consolas, monospace" font-size="12" letter-spacing="3" fill="#a8a29e">SYSTEMS LIVE · AWS</text>
+  </g>
+
+  <!-- name with a moving shine -->
+  <text x="62" y="176" font-family="Playfair Display, Georgia, 'Times New Roman', serif" font-size="96" font-weight="700" fill="#f5f0e6" letter-spacing="1">Saksham</text>
+  <g clip-path="url(#name)">
+    <rect x="-200" y="96" width="140" height="96" fill="url(#shine)" opacity="0.18" transform="skewX(-20)">
+      <animate attributeName="x" values="-200;1000;1000" keyTimes="0;0.5;1" dur="7s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="64" y="192" width="96" height="2" fill="url(#gold)"/>
+  <text x="64" y="232" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#d6d3d1" letter-spacing="0.3">Algorithmic trading systems for Indian derivatives, gold &amp; crypto</text>
+  <text x="64" y="262" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#8a8580" letter-spacing="0.3">Research on real tick-level data  ·  automated execution  ·  risk first</text>
+
+  <!-- minimal chart, right -->
+  <g transform="translate(840 120)">
+    <g stroke="#ffffff" stroke-opacity="0.06"><line x1="0" y1="40" x2="300" y2="40"/><line x1="0" y1="100" x2="300" y2="100"/><line x1="0" y1="160" x2="300" y2="160"/></g>
+    <path d="M0 170 L30 158 L55 164 L80 140 L105 146 L130 120 L155 126 L180 98 L205 106 L230 78 L255 84 L280 52 L300 46 L300 190 L0 190 Z" fill="url(#goldv)"/>
+    <path d="M0 170 L30 158 L55 164 L80 140 L105 146 L130 120 L155 126 L180 98 L205 106 L230 78 L255 84 L280 52 L300 46"
+          fill="none" stroke="url(#gold)" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="460" stroke-dashoffset="460">
+      <animate attributeName="stroke-dashoffset" values="460;0;0" keyTimes="0;0.55;1" dur="6s" repeatCount="indefinite"/>
+    </path>
+    <circle r="4" fill="#f5e6b8">
+      <animateMotion dur="6s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.55;1" calcMode="linear"
+        path="M0 170 L30 158 L55 164 L80 140 L105 146 L130 120 L155 126 L180 98 L205 106 L230 78 L255 84 L280 52 L300 46"/>
+    </circle>
+  </g>
+
+  <!-- ticker tape -->
+  <line x1="0" y1="352" x2="1200" y2="352" stroke="url(#gold)" stroke-opacity="0.5"/>
+  <g clip-path="url(#tape)" font-family="JetBrains Mono, SF Mono, Consolas, monospace" font-size="13" letter-spacing="2">
+    <g>
+      <text y="381" fill="#a8a29e">
+        <tspan x="0">SENSEX</tspan><tspan dx="10" fill="#d9bd72">OPTIONS</tspan><tspan dx="40">NIFTY 50</tspan><tspan dx="10" fill="#d9bd72">OPTIONS</tspan><tspan dx="40">XAUUSD</tspan><tspan dx="10" fill="#d9bd72">GOLD</tspan><tspan dx="40">BTC</tspan><tspan dx="10" fill="#d9bd72">CRYPTO</tspan><tspan dx="40">ETH</tspan><tspan dx="10" fill="#d9bd72">CRYPTO</tspan><tspan dx="40">PAXG</tspan><tspan dx="10" fill="#d9bd72">FUTURES</tspan><tspan dx="40">BSE · NSE · MCX</tspan><tspan dx="40">◆</tspan>
+        <tspan dx="40">SENSEX</tspan><tspan dx="10" fill="#d9bd72">OPTIONS</tspan><tspan dx="40">NIFTY 50</tspan><tspan dx="10" fill="#d9bd72">OPTIONS</tspan><tspan dx="40">XAUUSD</tspan><tspan dx="10" fill="#d9bd72">GOLD</tspan><tspan dx="40">BTC</tspan><tspan dx="10" fill="#d9bd72">CRYPTO</tspan><tspan dx="40">ETH</tspan><tspan dx="10" fill="#d9bd72">CRYPTO</tspan><tspan dx="40">PAXG</tspan><tspan dx="10" fill="#d9bd72">FUTURES</tspan><tspan dx="40">BSE · NSE · MCX</tspan><tspan dx="40">◆</tspan>
+      </text>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1196 0" dur="28s" repeatCount="indefinite"/>
+    </g>
+  </g>
+</svg>
