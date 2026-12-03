@@ -107,6 +107,10 @@ alerts:   Telegram, every entry & exit
 </p>
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/sakshamverma2030/sakshamverma2030/output/snake-gold.svg" alt="Golden contribution snake" width="100%"/>
+</p>
+
+<p align="center">
   <img src="assets/footer.svg" alt="Discipline · Data · Execution" width="80%"/>
 </p>
 
